@@ -36,7 +36,7 @@ Maven: baixe o ZIP em <https://maven.apache.org/download.cgi>, extraia (ex.: `C:
 **Linux (Debian/Ubuntu)**
 ```bash
 sudo apt update
-sudo apt install -y openjdk-17-jdk maven mysql-server
+sudo apt install -y git default-jdk maven mariadb-server
 sudo systemctl enable --now mysql
 ```
 Fedora: `sudo dnf install -y java-17-openjdk-devel maven mysql-server && sudo systemctl enable --now mysqld`
